@@ -1,0 +1,17 @@
+date,category,type,amount,description,merchant
+2026-02-20,Groceries,expense,82.40,Weekly grocery shopping,FreshMart
+2026-02-21,Utilities,expense,64.30,Internet bill,CityNet
+2026-02-23,Dining,expense,31.25,Lunch with team,Bistro One
+2026-02-24,Transportation,expense,22.10,Ride share,ZipCab
+2026-02-27,Groceries,expense,95.10,Supermarket restock,Green Basket
+2026-02-28,Salary,income,3200.00,Monthly salary,Acme Corp
+2026-03-02,Dining,expense,27.80,Coffee and sandwich,Bean House
+2026-03-03,Shopping,expense,49.99,Household items,Home Corner
+2026-03-06,Groceries,expense,76.55,Produce and dairy,FreshMart
+2026-03-08,Entertainment,expense,18.00,Movie ticket,CineMax
+2026-03-10,Dining,expense,43.90,Dinner,Urban Grill
+2026-03-11,Healthcare,expense,39.00,Pharmacy refill,WellCare
+2026-03-14,Groceries,expense,88.60,Weekly grocery shopping,Green Basket
+2026-03-15,Transportation,expense,17.25,Metro top-up,City Metro
+2026-01-05,Groceries,expense,120.00,Old grocery order,FreshMart
+2026-01-07,Dining,expense,52.00,Old dinner,Urban Grill

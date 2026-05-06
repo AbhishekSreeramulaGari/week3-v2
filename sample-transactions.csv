@@ -1,0 +1,47 @@
+date,category,type,amount,description
+2024-01-01,Salary,income,5000.00,Monthly salary
+2024-01-02,Groceries,expense,150.50,Weekly grocery shopping
+2024-01-03,Utilities,expense,120.00,Electric and water bill
+2024-01-05,Entertainment,expense,45.00,Movie tickets
+2024-01-07,Transportation,expense,60.00,Gas for car
+2024-01-08,Dining,expense,80.00,Restaurant dinner
+2024-01-10,Freelance,income,800.00,Consulting project
+2024-01-12,Healthcare,expense,200.00,Doctor visit
+2024-01-15,Groceries,expense,140.00,Weekly grocery shopping
+2024-01-16,Shopping,expense,250.00,New clothes
+2024-01-18,Utilities,expense,85.00,Internet bill
+2024-01-20,Entertainment,expense,30.00,Streaming subscriptions
+2024-01-22,Groceries,expense,160.00,Weekly grocery shopping
+2024-01-23,Transportation,expense,65.00,Gas for car
+2024-01-25,Dining,expense,95.00,Restaurant lunch and dinner
+2024-01-27,Bonus,income,1000.00,Performance bonus
+2024-01-28,Healthcare,expense,50.00,Pharmacy
+2024-01-29,Groceries,expense,145.00,Weekly grocery shopping
+2024-02-01,Salary,income,5000.00,Monthly salary
+2024-02-02,Rent,expense,1200.00,Monthly rent payment
+2024-02-03,Utilities,expense,115.00,Electric and water bill
+2024-02-05,Groceries,expense,155.00,Weekly grocery shopping
+2024-02-07,Transportation,expense,70.00,Gas and car wash
+2024-02-08,Entertainment,expense,60.00,Concert tickets
+2024-02-10,Dining,expense,75.00,Restaurant dinner
+2024-02-12,Groceries,expense,148.00,Weekly grocery shopping
+2024-02-14,Shopping,expense,120.00,Valentine's gifts
+2024-02-15,Freelance,income,650.00,Web design project
+2024-02-17,Healthcare,expense,180.00,Dental checkup
+2024-02-19,Groceries,expense,165.00,Weekly grocery shopping
+2024-02-20,Utilities,expense,90.00,Internet and phone
+2024-02-22,Entertainment,expense,40.00,Video games
+2024-02-24,Transportation,expense,55.00,Gas for car
+2024-02-26,Groceries,expense,142.00,Weekly grocery shopping
+2024-02-27,Dining,expense,110.00,Restaurant meals
+2024-02-28,Investment,income,200.00,Dividend payment
+2024-03-01,Salary,income,5000.00,Monthly salary
+2024-03-02,Rent,expense,1200.00,Monthly rent payment
+2024-03-03,Utilities,expense,125.00,Electric and water bill
+2024-03-05,Groceries,expense,158.00,Weekly grocery shopping
+2024-03-07,Transportation,expense,68.00,Gas for car
+2024-03-08,Shopping,expense,300.00,New laptop accessories
+2024-03-10,Dining,expense,85.00,Restaurant dinner
+2024-03-12,Groceries,expense,152.00,Weekly grocery shopping
+2024-03-14,Entertainment,expense,55.00,Theater tickets
+2024-03-15,Freelance,income,900.00,Consulting project

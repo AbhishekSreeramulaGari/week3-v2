@@ -1,0 +1,1001 @@
+﻿date,category,type,amount,description
+2025-10-05,Business,income,2672.62,Business transaction #1
+2024-10-20,Utilities,expense,192.12,Utilities transaction #2
+2025-10-09,Entertainment,expense,747.88,Entertainment transaction #3
+2024-12-02,Insurance,expense,450,Insurance transaction #4
+2024-06-18,Rent,expense,2387.98,Rent transaction #5
+2025-09-28,Healthcare,expense,115.97,Healthcare transaction #6
+2024-11-15,Home Maintenance,expense,700.46,Home Maintenance transaction #7
+2025-08-16,Groceries,expense,84.36,Groceries transaction #8
+2026-02-10,Education,expense,378.19,Education transaction #9
+2024-03-23,Shopping,expense,132.64,Shopping transaction #10
+2025-04-06,Pet Care,expense,359.13,Pet Care transaction #11
+2025-10-19,Shopping,expense,122.07,Shopping transaction #12
+2025-09-12,Utilities,expense,164.73,Utilities transaction #13
+2025-03-20,Fitness,expense,243.54,Fitness transaction #14
+2024-08-11,Salary,income,2539.73,Salary transaction #15
+2025-04-17,Utilities,expense,261.69,Utilities transaction #16
+2025-10-22,Utilities,expense,198.98,Utilities transaction #17
+2024-09-03,Rental Income,income,711.53,Rental Income transaction #18
+2024-11-22,Rent,expense,2425.24,Rent transaction #19
+2024-11-04,Travel,expense,1205.14,Travel transaction #20
+2024-11-07,Fitness,expense,649.45,Fitness transaction #21
+2024-10-08,Dining,expense,505.67,Dining transaction #22
+2024-09-22,Entertainment,expense,296.89,Entertainment transaction #23
+2024-05-03,Home Maintenance,expense,59.52,Home Maintenance transaction #24
+2025-04-28,Salary,income,1368.26,Salary transaction #25
+2024-08-31,Commission,income,4591.17,Commission transaction #26
+2024-08-29,Education,expense,568.85,Education transaction #27
+2025-10-07,Healthcare,expense,93.67,Healthcare transaction #28
+2025-09-01,Bonus,income,4547.68,Bonus transaction #29
+2025-04-30,Insurance,expense,167.93,Insurance transaction #30
+2026-01-18,Side Hustle,income,1168.21,Side Hustle transaction #31
+2024-09-15,Healthcare,expense,824.51,Healthcare transaction #32
+2024-08-30,Commission,income,4646.61,Commission transaction #33
+2025-08-11,Groceries,expense,49.51,Groceries transaction #34
+2025-02-20,Shopping,expense,831.38,Shopping transaction #35
+2024-07-25,Healthcare,expense,443.31,Healthcare transaction #36
+2026-01-15,Groceries,expense,160.61,Groceries transaction #37
+2026-02-03,Rent,expense,1669,Rent transaction #38
+2024-03-28,Groceries,expense,132.25,Groceries transaction #39
+2025-08-22,Subscriptions,expense,209.94,Subscriptions transaction #40
+2025-08-31,Home Maintenance,expense,123.45,Home Maintenance transaction #41
+2026-02-16,Dining,expense,384.74,Dining transaction #42
+2024-06-07,Transportation,expense,611.99,Transportation transaction #43
+2025-01-17,Refund,income,6555.41,Refund transaction #44
+2026-02-21,Education,expense,622.06,Education transaction #45
+2024-12-03,Groceries,expense,38.44,Groceries transaction #46
+2025-05-14,Subscriptions,expense,115.04,Subscriptions transaction #47
+2025-06-20,Pet Care,expense,487.86,Pet Care transaction #48
+2025-02-23,Investment,income,5209.2,Investment transaction #49
+2024-12-05,Pet Care,expense,302.37,Pet Care transaction #50
+2024-12-13,Side Hustle,income,5210.66,Side Hustle transaction #51
+2024-07-11,Entertainment,expense,299.47,Entertainment transaction #52
+2025-04-30,Pet Care,expense,811.74,Pet Care transaction #53
+2025-10-24,Shopping,expense,755.02,Shopping transaction #54
+2024-12-12,Gift,income,1740.21,Gift transaction #55
+2024-04-18,Pet Care,expense,859.89,Pet Care transaction #56
+2024-03-31,Insurance,expense,363.89,Insurance transaction #57
+2025-06-17,Travel,expense,597.07,Travel transaction #58
+2025-11-16,Side Hustle,income,5852.87,Side Hustle transaction #59
+2026-03-04,Dining,expense,36,Dining transaction #60
+2024-12-20,Insurance,expense,161.6,Insurance transaction #61
+2026-02-07,Rent,expense,2286.34,Rent transaction #62
+2026-01-17,Healthcare,expense,886.1,Healthcare transaction #63
+2025-01-24,Rent,expense,2296.44,Rent transaction #64
+2025-05-12,Education,expense,48.17,Education transaction #65
+2024-11-20,Utilities,expense,186.23,Utilities transaction #66
+2024-07-14,Travel,expense,937.39,Travel transaction #67
+2024-08-29,Healthcare,expense,566.1,Healthcare transaction #68
+2025-01-23,Salary,income,509.6,Salary transaction #69
+2026-01-23,Travel,expense,1491.43,Travel transaction #70
+2025-09-12,Subscriptions,expense,97.27,Subscriptions transaction #71
+2025-12-26,Insurance,expense,452.75,Insurance transaction #72
+2025-04-16,Freelance,income,1897.03,Freelance transaction #73
+2025-07-18,Education,expense,221.85,Education transaction #74
+2025-11-23,Pet Care,expense,667.66,Pet Care transaction #75
+2025-04-14,Entertainment,expense,796.76,Entertainment transaction #76
+2024-07-27,Rental Income,income,4091,Rental Income transaction #77
+2026-02-09,Healthcare,expense,688.7,Healthcare transaction #78
+2025-07-27,Entertainment,expense,63.09,Entertainment transaction #79
+2026-01-30,Utilities,expense,340.42,Utilities transaction #80
+2024-07-04,Shopping,expense,608.91,Shopping transaction #81
+2025-08-08,Home Maintenance,expense,531.94,Home Maintenance transaction #82
+2024-05-13,Fitness,expense,108.05,Fitness transaction #83
+2025-01-24,Home Maintenance,expense,836.44,Home Maintenance transaction #84
+2024-11-24,Travel,expense,429.55,Travel transaction #85
+2025-12-30,Rent,expense,1722.5,Rent transaction #86
+2024-11-26,Fitness,expense,284.28,Fitness transaction #87
+2024-06-03,Home Maintenance,expense,765.03,Home Maintenance transaction #88
+2024-12-05,Rental Income,income,4981.82,Rental Income transaction #89
+2024-12-01,Transportation,expense,527.17,Transportation transaction #90
+2025-01-08,Healthcare,expense,425.27,Healthcare transaction #91
+2025-11-07,Pet Care,expense,725.55,Pet Care transaction #92
+2024-09-17,Rent,expense,1989,Rent transaction #93
+2025-09-15,Travel,expense,1179.94,Travel transaction #94
+2026-03-14,Pet Care,expense,606.21,Pet Care transaction #95
+2024-09-04,Groceries,expense,249.43,Groceries transaction #96
+2025-02-19,Home Maintenance,expense,393.59,Home Maintenance transaction #97
+2024-06-18,Transportation,expense,258.27,Transportation transaction #98
+2025-05-30,Travel,expense,1560.53,Travel transaction #99
+2025-10-09,Pet Care,expense,208.09,Pet Care transaction #100
+2024-11-24,Shopping,expense,519.13,Shopping transaction #101
+2024-11-23,Fitness,expense,116.83,Fitness transaction #102
+2024-04-14,Insurance,expense,800,Insurance transaction #103
+2024-07-01,Shopping,expense,344.74,Shopping transaction #104
+2024-04-15,Pet Care,expense,308.91,Pet Care transaction #105
+2024-07-31,Home Maintenance,expense,330.83,Home Maintenance transaction #106
+2025-08-15,Side Hustle,income,228.79,Side Hustle transaction #107
+2025-04-15,Subscriptions,expense,837.77,Subscriptions transaction #108
+2025-10-21,Insurance,expense,475.58,Insurance transaction #109
+2024-06-29,Side Hustle,income,1302.55,Side Hustle transaction #110
+2024-09-26,Fitness,expense,689.49,Fitness transaction #111
+2025-05-01,Shopping,expense,42.7,Shopping transaction #112
+2025-01-03,Subscriptions,expense,138.67,Subscriptions transaction #113
+2024-07-23,Groceries,expense,99.59,Groceries transaction #114
+2026-01-06,Shopping,expense,652.9,Shopping transaction #115
+2025-07-25,Refund,income,5667.9,Refund transaction #116
+2024-12-14,Shopping,expense,896.42,Shopping transaction #117
+2025-07-15,Rent,expense,2683.62,Rent transaction #118
+2025-06-19,Groceries,expense,47.19,Groceries transaction #119
+2025-06-19,Entertainment,expense,647.1,Entertainment transaction #120
+2025-10-22,Home Maintenance,expense,102,Home Maintenance transaction #121
+2026-02-12,Transportation,expense,610.88,Transportation transaction #122
+2025-04-27,Insurance,expense,408.87,Insurance transaction #123
+2024-08-20,Shopping,expense,226.71,Shopping transaction #124
+2024-11-23,Transportation,expense,318.27,Transportation transaction #125
+2026-03-05,Utilities,expense,265.28,Utilities transaction #126
+2024-09-28,Education,expense,459.27,Education transaction #127
+2025-02-28,Insurance,expense,817.66,Insurance transaction #128
+2025-01-02,Insurance,expense,54.49,Insurance transaction #129
+2026-01-07,Commission,income,6993.16,Commission transaction #130
+2026-01-26,Entertainment,expense,678.39,Entertainment transaction #131
+2024-04-25,Shopping,expense,378.29,Shopping transaction #132
+2025-12-30,Dining,expense,660.09,Dining transaction #133
+2024-05-15,Rental Income,income,4540.82,Rental Income transaction #134
+2024-12-17,Travel,expense,1452.89,Travel transaction #135
+2025-06-03,Entertainment,expense,845.02,Entertainment transaction #136
+2024-08-19,Transportation,expense,718.3,Transportation transaction #137
+2025-05-07,Fitness,expense,774.02,Fitness transaction #138
+2024-06-27,Travel,expense,1797.23,Travel transaction #139
+2024-07-18,Subscriptions,expense,780.3,Subscriptions transaction #140
+2026-01-14,Dining,expense,244.18,Dining transaction #141
+2025-11-30,Utilities,expense,141.25,Utilities transaction #142
+2024-05-09,Utilities,expense,228.05,Utilities transaction #143
+2025-12-04,Insurance,expense,236.56,Insurance transaction #144
+2025-10-31,Education,expense,176.16,Education transaction #145
+2025-02-27,Pet Care,expense,762.06,Pet Care transaction #146
+2025-05-24,Freelance,income,3412.75,Freelance transaction #147
+2025-12-24,Healthcare,expense,699.65,Healthcare transaction #148
+2024-04-14,Shopping,expense,86.3,Shopping transaction #149
+2025-11-09,Travel,expense,1949.41,Travel transaction #150
+2024-08-06,Subscriptions,expense,769.07,Subscriptions transaction #151
+2025-01-29,Shopping,expense,61.98,Shopping transaction #152
+2024-12-17,Education,expense,507.37,Education transaction #153
+2024-11-10,Travel,expense,865.9,Travel transaction #154
+2025-07-25,Insurance,expense,108.75,Insurance transaction #155
+2024-10-19,Pet Care,expense,287.62,Pet Care transaction #156
+2024-09-27,Entertainment,expense,784.38,Entertainment transaction #157
+2025-03-07,Insurance,expense,497.82,Insurance transaction #158
+2024-05-23,Travel,expense,1333.99,Travel transaction #159
+2026-03-07,Transportation,expense,28.06,Transportation transaction #160
+2024-09-19,Rent,expense,1487.2,Rent transaction #161
+2025-05-21,Pet Care,expense,246.89,Pet Care transaction #162
+2025-01-06,Entertainment,expense,172.22,Entertainment transaction #163
+2025-10-06,Education,expense,594.88,Education transaction #164
+2025-02-19,Entertainment,expense,739.04,Entertainment transaction #165
+2024-09-04,Investment,income,5734.25,Investment transaction #166
+2024-10-10,Home Maintenance,expense,818.55,Home Maintenance transaction #167
+2025-10-30,Fitness,expense,85.47,Fitness transaction #168
+2025-11-08,Transportation,expense,58.36,Transportation transaction #169
+2025-11-20,Entertainment,expense,290.85,Entertainment transaction #170
+2025-08-04,Home Maintenance,expense,679.52,Home Maintenance transaction #171
+2024-10-01,Transportation,expense,315.63,Transportation transaction #172
+2025-08-15,Freelance,income,3989.8,Freelance transaction #173
+2024-09-02,Bonus,income,4341.97,Bonus transaction #174
+2025-10-14,Utilities,expense,87.15,Utilities transaction #175
+2025-05-24,Entertainment,expense,659.29,Entertainment transaction #176
+2025-04-15,Insurance,expense,504.7,Insurance transaction #177
+2025-05-27,Healthcare,expense,384.58,Healthcare transaction #178
+2024-04-19,Utilities,expense,83.6,Utilities transaction #179
+2025-03-20,Utilities,expense,249.9,Utilities transaction #180
+2025-12-06,Pet Care,expense,409.1,Pet Care transaction #181
+2025-05-07,Dining,expense,886.38,Dining transaction #182
+2024-06-13,Utilities,expense,144.07,Utilities transaction #183
+2024-03-31,Side Hustle,income,6807.53,Side Hustle transaction #184
+2024-05-25,Healthcare,expense,649.02,Healthcare transaction #185
+2024-07-24,Rent,expense,1865.82,Rent transaction #186
+2026-01-09,Rent,expense,2137.43,Rent transaction #187
+2025-06-01,Education,expense,311.96,Education transaction #188
+2024-10-02,Rent,expense,2531.78,Rent transaction #189
+2025-01-13,Shopping,expense,287.93,Shopping transaction #190
+2025-07-27,Dining,expense,384.28,Dining transaction #191
+2025-04-24,Fitness,expense,395.04,Fitness transaction #192
+2025-05-21,Healthcare,expense,383.82,Healthcare transaction #193
+2024-09-25,Education,expense,798.52,Education transaction #194
+2025-11-21,Freelance,income,4927.9,Freelance transaction #195
+2024-09-29,Entertainment,expense,776.41,Entertainment transaction #196
+2025-01-02,Home Maintenance,expense,222.26,Home Maintenance transaction #197
+2025-09-03,Education,expense,432.82,Education transaction #198
+2025-05-19,Refund,income,3094.78,Refund transaction #199
+2025-08-07,Transportation,expense,727.82,Transportation transaction #200
+2025-10-24,Entertainment,expense,587.42,Entertainment transaction #201
+2025-04-25,Insurance,expense,368.81,Insurance transaction #202
+2024-10-18,Pet Care,expense,121.96,Pet Care transaction #203
+2025-10-29,Transportation,expense,234.42,Transportation transaction #204
+2024-03-25,Entertainment,expense,615.46,Entertainment transaction #205
+2026-02-27,Subscriptions,expense,639.75,Subscriptions transaction #206
+2025-11-01,Pet Care,expense,31.97,Pet Care transaction #207
+2025-11-28,Home Maintenance,expense,737.59,Home Maintenance transaction #208
+2024-09-20,Rent,expense,2229.88,Rent transaction #209
+2025-07-25,Utilities,expense,131.33,Utilities transaction #210
+2024-04-20,Rent,expense,2288.12,Rent transaction #211
+2024-11-27,Shopping,expense,319.79,Shopping transaction #212
+2024-08-31,Home Maintenance,expense,160.11,Home Maintenance transaction #213
+2026-03-09,Rental Income,income,4092.19,Rental Income transaction #214
+2024-05-22,Home Maintenance,expense,771.71,Home Maintenance transaction #215
+2026-01-23,Shopping,expense,209.02,Shopping transaction #216
+2024-07-29,Transportation,expense,394.38,Transportation transaction #217
+2024-07-20,Entertainment,expense,270.02,Entertainment transaction #218
+2025-03-30,Utilities,expense,328.6,Utilities transaction #219
+2025-05-22,Pet Care,expense,533,Pet Care transaction #220
+2025-11-23,Shopping,expense,126.44,Shopping transaction #221
+2025-11-04,Education,expense,316.28,Education transaction #222
+2025-12-19,Healthcare,expense,167.64,Healthcare transaction #223
+2025-07-26,Pet Care,expense,895.59,Pet Care transaction #224
+2024-04-23,Dining,expense,34.17,Dining transaction #225
+2026-02-21,Pet Care,expense,568.15,Pet Care transaction #226
+2026-01-16,Shopping,expense,491.21,Shopping transaction #227
+2025-12-04,Travel,expense,1483.33,Travel transaction #228
+2024-12-20,Business,income,2614.67,Business transaction #229
+2024-05-23,Pet Care,expense,233.97,Pet Care transaction #230
+2025-04-28,Education,expense,251.53,Education transaction #231
+2025-04-28,Transportation,expense,173.64,Transportation transaction #232
+2025-02-05,Healthcare,expense,168.11,Healthcare transaction #233
+2025-10-22,Fitness,expense,581.84,Fitness transaction #234
+2024-04-16,Healthcare,expense,843.92,Healthcare transaction #235
+2026-01-07,Dining,expense,92.24,Dining transaction #236
+2025-08-23,Insurance,expense,32.64,Insurance transaction #237
+2024-10-19,Pet Care,expense,543.88,Pet Care transaction #238
+2024-09-24,Entertainment,expense,296.75,Entertainment transaction #239
+2025-04-07,Healthcare,expense,600,Healthcare transaction #240
+2024-03-29,Utilities,expense,332.47,Utilities transaction #241
+2024-11-02,Rent,expense,1549.62,Rent transaction #242
+2024-08-28,Fitness,expense,461.28,Fitness transaction #243
+2025-03-10,Fitness,expense,709.01,Fitness transaction #244
+2024-04-26,Travel,expense,1095.33,Travel transaction #245
+2024-08-22,Gift,income,489.58,Gift transaction #246
+2025-11-16,Commission,income,1382.55,Commission transaction #247
+2025-02-04,Fitness,expense,119.82,Fitness transaction #248
+2024-05-30,Rent,expense,2060.12,Rent transaction #249
+2024-10-18,Pet Care,expense,112,Pet Care transaction #250
+2025-05-26,Pet Care,expense,123.25,Pet Care transaction #251
+2025-07-04,Dining,expense,584.77,Dining transaction #252
+2025-04-29,Rent,expense,1974.44,Rent transaction #253
+2025-06-05,Groceries,expense,110.82,Groceries transaction #254
+2026-01-14,Shopping,expense,147.53,Shopping transaction #255
+2026-01-03,Shopping,expense,498.29,Shopping transaction #256
+2024-04-29,Business,income,2347.38,Business transaction #257
+2024-11-29,Insurance,expense,305.23,Insurance transaction #258
+2025-02-07,Subscriptions,expense,676.7,Subscriptions transaction #259
+2024-06-30,Bonus,income,5058.37,Bonus transaction #260
+2024-09-23,Side Hustle,income,4860.89,Side Hustle transaction #261
+2024-07-09,Business,income,1867.41,Business transaction #262
+2024-03-26,Commission,income,4027.91,Commission transaction #263
+2025-02-10,Groceries,expense,246.26,Groceries transaction #264
+2024-07-21,Subscriptions,expense,159.44,Subscriptions transaction #265
+2024-07-10,Healthcare,expense,455.09,Healthcare transaction #266
+2024-11-04,Insurance,expense,767.76,Insurance transaction #267
+2025-08-08,Healthcare,expense,303.12,Healthcare transaction #268
+2025-05-08,Fitness,expense,520.7,Fitness transaction #269
+2024-07-09,Healthcare,expense,238.72,Healthcare transaction #270
+2024-10-27,Transportation,expense,794.75,Transportation transaction #271
+2025-06-18,Fitness,expense,657.86,Fitness transaction #272
+2025-09-13,Groceries,expense,157.92,Groceries transaction #273
+2024-11-24,Dining,expense,418.21,Dining transaction #274
+2025-11-19,Salary,income,6523.27,Salary transaction #275
+2025-01-23,Shopping,expense,375.22,Shopping transaction #276
+2024-06-15,Transportation,expense,740.27,Transportation transaction #277
+2025-02-08,Utilities,expense,218.06,Utilities transaction #278
+2025-03-03,Business,income,3315.92,Business transaction #279
+2026-02-11,Rent,expense,2222.74,Rent transaction #280
+2026-01-28,Groceries,expense,116.25,Groceries transaction #281
+2025-09-12,Healthcare,expense,754.77,Healthcare transaction #282
+2025-04-16,Education,expense,15.54,Education transaction #283
+2025-05-19,Healthcare,expense,805.37,Healthcare transaction #284
+2025-08-15,Freelance,income,862.25,Freelance transaction #285
+2024-08-15,Fitness,expense,234.84,Fitness transaction #286
+2024-12-31,Travel,expense,1093.04,Travel transaction #287
+2025-06-29,Entertainment,expense,40.02,Entertainment transaction #288
+2024-11-22,Travel,expense,626.73,Travel transaction #289
+2025-10-13,Healthcare,expense,332.3,Healthcare transaction #290
+2025-03-02,Subscriptions,expense,196.71,Subscriptions transaction #291
+2026-02-14,Subscriptions,expense,200.61,Subscriptions transaction #292
+2025-10-22,Travel,expense,1376.14,Travel transaction #293
+2025-09-13,Subscriptions,expense,83.73,Subscriptions transaction #294
+2025-09-09,Healthcare,expense,71.67,Healthcare transaction #295
+2026-01-22,Healthcare,expense,862.51,Healthcare transaction #296
+2025-01-16,Shopping,expense,470.24,Shopping transaction #297
+2025-08-03,Insurance,expense,690.7,Insurance transaction #298
+2025-06-28,Healthcare,expense,677.73,Healthcare transaction #299
+2025-04-09,Entertainment,expense,385.5,Entertainment transaction #300
+2024-10-19,Investment,income,510.57,Investment transaction #301
+2026-01-19,Entertainment,expense,136.27,Entertainment transaction #302
+2025-05-07,Business,income,5809.94,Business transaction #303
+2024-10-22,Dining,expense,455.78,Dining transaction #304
+2025-08-25,Groceries,expense,198.75,Groceries transaction #305
+2025-12-21,Fitness,expense,231.33,Fitness transaction #306
+2025-09-26,Healthcare,expense,659.6,Healthcare transaction #307
+2025-06-29,Shopping,expense,470.13,Shopping transaction #308
+2024-09-25,Home Maintenance,expense,417.72,Home Maintenance transaction #309
+2025-08-22,Bonus,income,3908.54,Bonus transaction #310
+2024-04-27,Groceries,expense,152.65,Groceries transaction #311
+2024-05-14,Dining,expense,689.76,Dining transaction #312
+2024-11-28,Shopping,expense,814.24,Shopping transaction #313
+2025-09-24,Insurance,expense,341.34,Insurance transaction #314
+2026-01-04,Healthcare,expense,868.78,Healthcare transaction #315
+2025-01-07,Gift,income,1382.73,Gift transaction #316
+2024-06-20,Education,expense,392.64,Education transaction #317
+2026-01-27,Healthcare,expense,860.18,Healthcare transaction #318
+2025-09-16,Entertainment,expense,664.76,Entertainment transaction #319
+2024-08-24,Transportation,expense,211.65,Transportation transaction #320
+2024-12-20,Pet Care,expense,860.9,Pet Care transaction #321
+2024-11-07,Home Maintenance,expense,553.54,Home Maintenance transaction #322
+2025-01-04,Shopping,expense,776.18,Shopping transaction #323
+2025-05-17,Rent,expense,2157.68,Rent transaction #324
+2026-02-27,Insurance,expense,388.39,Insurance transaction #325
+2025-02-08,Transportation,expense,478.88,Transportation transaction #326
+2025-12-26,Gift,income,5339.98,Gift transaction #327
+2025-08-11,Transportation,expense,418.36,Transportation transaction #328
+2024-10-18,Home Maintenance,expense,326.47,Home Maintenance transaction #329
+2024-09-14,Transportation,expense,38.64,Transportation transaction #330
+2025-12-14,Groceries,expense,38.43,Groceries transaction #331
+2025-10-05,Insurance,expense,839.46,Insurance transaction #332
+2025-05-29,Rent,expense,2156.62,Rent transaction #333
+2025-07-20,Shopping,expense,195.8,Shopping transaction #334
+2025-07-25,Rent,expense,2235.58,Rent transaction #335
+2026-02-20,Healthcare,expense,618.19,Healthcare transaction #336
+2025-12-23,Home Maintenance,expense,119.37,Home Maintenance transaction #337
+2024-08-01,Transportation,expense,432.27,Transportation transaction #338
+2025-07-30,Education,expense,813.71,Education transaction #339
+2025-01-28,Freelance,income,3122.8,Freelance transaction #340
+2024-09-08,Fitness,expense,108.55,Fitness transaction #341
+2024-04-10,Subscriptions,expense,449.81,Subscriptions transaction #342
+2025-08-26,Shopping,expense,687.08,Shopping transaction #343
+2025-07-16,Shopping,expense,48.23,Shopping transaction #344
+2024-07-21,Subscriptions,expense,434.16,Subscriptions transaction #345
+2024-12-02,Utilities,expense,274.5,Utilities transaction #346
+2025-12-29,Business,income,1326.47,Business transaction #347
+2025-04-11,Side Hustle,income,5890.86,Side Hustle transaction #348
+2025-04-03,Pet Care,expense,228.16,Pet Care transaction #349
+2024-07-24,Groceries,expense,126,Groceries transaction #350
+2025-05-05,Education,expense,887.73,Education transaction #351
+2026-02-01,Business,income,2825.7,Business transaction #352
+2024-11-26,Groceries,expense,25.28,Groceries transaction #353
+2025-11-09,Entertainment,expense,857.09,Entertainment transaction #354
+2025-11-22,Fitness,expense,440.48,Fitness transaction #355
+2025-02-02,Subscriptions,expense,811.16,Subscriptions transaction #356
+2025-11-28,Entertainment,expense,400.87,Entertainment transaction #357
+2024-10-09,Dining,expense,86.19,Dining transaction #358
+2024-08-12,Healthcare,expense,375.28,Healthcare transaction #359
+2025-08-06,Utilities,expense,117.04,Utilities transaction #360
+2025-10-10,Healthcare,expense,231.69,Healthcare transaction #361
+2025-12-13,Subscriptions,expense,859.26,Subscriptions transaction #362
+2025-01-09,Groceries,expense,232.72,Groceries transaction #363
+2025-01-03,Gift,income,3841.7,Gift transaction #364
+2025-12-22,Home Maintenance,expense,202.46,Home Maintenance transaction #365
+2025-12-01,Healthcare,expense,23.54,Healthcare transaction #366
+2026-02-24,Pet Care,expense,768.79,Pet Care transaction #367
+2024-10-15,Groceries,expense,87.98,Groceries transaction #368
+2025-02-05,Rental Income,income,6982.09,Rental Income transaction #369
+2025-11-01,Salary,income,2354.29,Salary transaction #370
+2024-10-01,Groceries,expense,96.13,Groceries transaction #371
+2024-10-31,Fitness,expense,147,Fitness transaction #372
+2025-08-20,Subscriptions,expense,656.25,Subscriptions transaction #373
+2024-05-06,Pet Care,expense,524.52,Pet Care transaction #374
+2024-12-01,Fitness,expense,781.4,Fitness transaction #375
+2024-11-19,Fitness,expense,450.58,Fitness transaction #376
+2024-05-01,Travel,expense,215.38,Travel transaction #377
+2024-12-24,Insurance,expense,72.33,Insurance transaction #378
+2025-10-12,Transportation,expense,157.72,Transportation transaction #379
+2025-08-24,Insurance,expense,457.22,Insurance transaction #380
+2024-09-16,Entertainment,expense,857.47,Entertainment transaction #381
+2026-01-05,Bonus,income,1243.31,Bonus transaction #382
+2024-06-20,Education,expense,99.5,Education transaction #383
+2024-05-06,Insurance,expense,37.51,Insurance transaction #384
+2025-02-08,Groceries,expense,130.34,Groceries transaction #385
+2025-09-14,Shopping,expense,21.12,Shopping transaction #386
+2024-11-11,Entertainment,expense,642.51,Entertainment transaction #387
+2025-01-26,Travel,expense,1329.55,Travel transaction #388
+2025-05-24,Dining,expense,544.12,Dining transaction #389
+2024-10-12,Utilities,expense,293.46,Utilities transaction #390
+2025-02-05,Side Hustle,income,940.37,Side Hustle transaction #391
+2025-03-01,Education,expense,262.28,Education transaction #392
+2024-10-06,Fitness,expense,265.4,Fitness transaction #393
+2025-09-25,Education,expense,709.37,Education transaction #394
+2026-02-06,Rent,expense,2501.89,Rent transaction #395
+2025-07-19,Rent,expense,2197,Rent transaction #396
+2025-08-15,Dining,expense,297.87,Dining transaction #397
+2025-08-21,Investment,income,2339.93,Investment transaction #398
+2024-10-16,Rent,expense,2600.42,Rent transaction #399
+2025-11-24,Subscriptions,expense,581.61,Subscriptions transaction #400
+2024-12-14,Gift,income,1805.84,Gift transaction #401
+2025-04-14,Fitness,expense,181.9,Fitness transaction #402
+2025-03-23,Home Maintenance,expense,329.39,Home Maintenance transaction #403
+2026-02-02,Rent,expense,2322.59,Rent transaction #404
+2025-09-26,Groceries,expense,85.76,Groceries transaction #405
+2024-07-21,Freelance,income,1297.37,Freelance transaction #406
+2024-11-24,Education,expense,64.96,Education transaction #407
+2025-07-14,Dining,expense,232.11,Dining transaction #408
+2025-09-19,Groceries,expense,197.48,Groceries transaction #409
+2025-05-27,Entertainment,expense,634.4,Entertainment transaction #410
+2024-09-10,Entertainment,expense,645.79,Entertainment transaction #411
+2024-11-30,Insurance,expense,774.86,Insurance transaction #412
+2025-12-18,Home Maintenance,expense,712.6,Home Maintenance transaction #413
+2024-08-19,Fitness,expense,371.19,Fitness transaction #414
+2024-12-08,Healthcare,expense,285.54,Healthcare transaction #415
+2025-12-21,Fitness,expense,466.63,Fitness transaction #416
+2025-09-23,Pet Care,expense,741.29,Pet Care transaction #417
+2024-09-12,Pet Care,expense,95.13,Pet Care transaction #418
+2025-07-06,Transportation,expense,333.52,Transportation transaction #419
+2024-08-27,Subscriptions,expense,354.89,Subscriptions transaction #420
+2024-11-14,Dining,expense,110.44,Dining transaction #421
+2024-04-03,Rent,expense,2766.83,Rent transaction #422
+2025-09-25,Entertainment,expense,670.91,Entertainment transaction #423
+2024-09-15,Fitness,expense,756.76,Fitness transaction #424
+2024-08-21,Healthcare,expense,336.24,Healthcare transaction #425
+2025-08-09,Rent,expense,1599.85,Rent transaction #426
+2024-09-22,Salary,income,1452.53,Salary transaction #427
+2025-01-16,Dining,expense,704.09,Dining transaction #428
+2025-07-29,Groceries,expense,35.72,Groceries transaction #429
+2024-10-05,Pet Care,expense,634.27,Pet Care transaction #430
+2025-04-11,Home Maintenance,expense,715.87,Home Maintenance transaction #431
+2025-04-04,Healthcare,expense,66.18,Healthcare transaction #432
+2025-02-28,Transportation,expense,830.01,Transportation transaction #433
+2025-03-09,Subscriptions,expense,726.71,Subscriptions transaction #434
+2025-08-21,Healthcare,expense,664.1,Healthcare transaction #435
+2025-05-27,Utilities,expense,154,Utilities transaction #436
+2025-11-06,Entertainment,expense,841.88,Entertainment transaction #437
+2025-10-31,Fitness,expense,756,Fitness transaction #438
+2025-01-09,Rental Income,income,1926.6,Rental Income transaction #439
+2025-10-03,Travel,expense,1473.06,Travel transaction #440
+2024-10-10,Groceries,expense,115.54,Groceries transaction #441
+2025-09-10,Insurance,expense,371.02,Insurance transaction #442
+2024-09-14,Pet Care,expense,188.18,Pet Care transaction #443
+2024-10-05,Subscriptions,expense,97.11,Subscriptions transaction #444
+2025-07-30,Fitness,expense,614.23,Fitness transaction #445
+2025-01-20,Dining,expense,721.83,Dining transaction #446
+2024-12-13,Bonus,income,943.39,Bonus transaction #447
+2025-04-20,Fitness,expense,840.55,Fitness transaction #448
+2024-12-17,Healthcare,expense,117,Healthcare transaction #449
+2025-09-16,Education,expense,446.08,Education transaction #450
+2025-03-28,Dining,expense,274.73,Dining transaction #451
+2025-09-20,Home Maintenance,expense,302.78,Home Maintenance transaction #452
+2025-04-20,Shopping,expense,870.88,Shopping transaction #453
+2026-02-19,Education,expense,172.26,Education transaction #454
+2024-05-31,Commission,income,4032.15,Commission transaction #455
+2024-12-31,Shopping,expense,218.46,Shopping transaction #456
+2024-07-10,Groceries,expense,195.35,Groceries transaction #457
+2025-08-03,Fitness,expense,277.91,Fitness transaction #458
+2024-11-23,Insurance,expense,775.88,Insurance transaction #459
+2024-12-28,Pet Care,expense,831.63,Pet Care transaction #460
+2025-06-06,Investment,income,2661.17,Investment transaction #461
+2025-06-10,Fitness,expense,643.29,Fitness transaction #462
+2024-05-01,Education,expense,323.54,Education transaction #463
+2024-03-27,Transportation,expense,481.85,Transportation transaction #464
+2026-01-15,Subscriptions,expense,220.34,Subscriptions transaction #465
+2025-12-01,Fitness,expense,375.17,Fitness transaction #466
+2025-06-06,Education,expense,34.96,Education transaction #467
+2025-03-30,Subscriptions,expense,711.17,Subscriptions transaction #468
+2024-10-30,Dining,expense,720.19,Dining transaction #469
+2025-11-18,Rent,expense,2027.6,Rent transaction #470
+2025-06-07,Utilities,expense,183.13,Utilities transaction #471
+2025-11-02,Fitness,expense,135.11,Fitness transaction #472
+2024-09-02,Travel,expense,2033.95,Travel transaction #473
+2025-10-08,Shopping,expense,802.93,Shopping transaction #474
+2024-11-11,Shopping,expense,170.67,Shopping transaction #475
+2025-01-08,Rent,expense,1604.65,Rent transaction #476
+2025-02-14,Side Hustle,income,1692.1,Side Hustle transaction #477
+2024-03-30,Freelance,income,4483.5,Freelance transaction #478
+2025-10-19,Rent,expense,1781.82,Rent transaction #479
+2024-12-16,Travel,expense,195.2,Travel transaction #480
+2024-06-15,Healthcare,expense,120.76,Healthcare transaction #481
+2025-11-04,Shopping,expense,408.54,Shopping transaction #482
+2024-08-30,Groceries,expense,177.22,Groceries transaction #483
+2025-01-24,Bonus,income,3111.34,Bonus transaction #484
+2024-06-11,Dining,expense,611.29,Dining transaction #485
+2025-07-26,Healthcare,expense,183.91,Healthcare transaction #486
+2025-10-01,Groceries,expense,97.65,Groceries transaction #487
+2026-01-05,Travel,expense,681.06,Travel transaction #488
+2025-06-20,Home Maintenance,expense,18.7,Home Maintenance transaction #489
+2024-08-21,Subscriptions,expense,329.49,Subscriptions transaction #490
+2026-02-19,Groceries,expense,206.72,Groceries transaction #491
+2025-10-19,Pet Care,expense,327.45,Pet Care transaction #492
+2025-11-10,Travel,expense,1929.95,Travel transaction #493
+2025-03-26,Shopping,expense,166.83,Shopping transaction #494
+2025-03-24,Fitness,expense,581.89,Fitness transaction #495
+2024-05-19,Side Hustle,income,487.16,Side Hustle transaction #496
+2025-08-21,Rent,expense,1868.94,Rent transaction #497
+2025-03-26,Insurance,expense,695.38,Insurance transaction #498
+2025-04-22,Pet Care,expense,433.5,Pet Care transaction #499
+2025-09-29,Dining,expense,272.02,Dining transaction #500
+2025-10-29,Investment,income,4480.39,Investment transaction #501
+2026-02-17,Entertainment,expense,168.68,Entertainment transaction #502
+2025-11-05,Pet Care,expense,845.64,Pet Care transaction #503
+2024-12-11,Education,expense,299.94,Education transaction #504
+2025-04-18,Insurance,expense,768.76,Insurance transaction #505
+2025-03-14,Utilities,expense,222.84,Utilities transaction #506
+2024-12-29,Rent,expense,2686.65,Rent transaction #507
+2024-08-26,Healthcare,expense,899.58,Healthcare transaction #508
+2024-06-03,Rental Income,income,769.87,Rental Income transaction #509
+2025-10-31,Entertainment,expense,240.84,Entertainment transaction #510
+2024-04-14,Fitness,expense,207.33,Fitness transaction #511
+2024-12-02,Insurance,expense,275.27,Insurance transaction #512
+2025-01-31,Education,expense,155.13,Education transaction #513
+2025-03-10,Entertainment,expense,759.51,Entertainment transaction #514
+2025-06-25,Commission,income,941.13,Commission transaction #515
+2024-05-06,Rent,expense,2341.46,Rent transaction #516
+2025-10-30,Education,expense,586.06,Education transaction #517
+2025-04-15,Pet Care,expense,561.88,Pet Care transaction #518
+2026-01-24,Subscriptions,expense,586.59,Subscriptions transaction #519
+2025-06-15,Education,expense,354.1,Education transaction #520
+2025-08-03,Pet Care,expense,635.91,Pet Care transaction #521
+2025-02-28,Side Hustle,income,2866.83,Side Hustle transaction #522
+2026-01-11,Bonus,income,2096.7,Bonus transaction #523
+2024-05-05,Education,expense,814.95,Education transaction #524
+2024-10-18,Fitness,expense,284.37,Fitness transaction #525
+2024-12-30,Home Maintenance,expense,536.08,Home Maintenance transaction #526
+2025-08-06,Freelance,income,5662.36,Freelance transaction #527
+2025-09-28,Dining,expense,67.3,Dining transaction #528
+2025-11-11,Entertainment,expense,891.2,Entertainment transaction #529
+2024-12-02,Side Hustle,income,3791.29,Side Hustle transaction #530
+2025-01-27,Entertainment,expense,667.51,Entertainment transaction #531
+2026-03-08,Insurance,expense,318.6,Insurance transaction #532
+2025-10-16,Dining,expense,870.37,Dining transaction #533
+2026-02-27,Transportation,expense,381.16,Transportation transaction #534
+2025-05-30,Subscriptions,expense,208.32,Subscriptions transaction #535
+2025-01-08,Travel,expense,2169.57,Travel transaction #536
+2025-11-08,Healthcare,expense,486.53,Healthcare transaction #537
+2024-11-08,Salary,income,4828.75,Salary transaction #538
+2025-07-05,Fitness,expense,867.16,Fitness transaction #539
+2025-06-04,Pet Care,expense,422.25,Pet Care transaction #540
+2024-08-13,Insurance,expense,206.65,Insurance transaction #541
+2025-12-13,Shopping,expense,288.49,Shopping transaction #542
+2026-01-12,Home Maintenance,expense,582.97,Home Maintenance transaction #543
+2025-01-11,Commission,income,5928.58,Commission transaction #544
+2025-04-04,Transportation,expense,759.31,Transportation transaction #545
+2024-03-19,Healthcare,expense,256,Healthcare transaction #546
+2025-07-12,Refund,income,5638.71,Refund transaction #547
+2025-04-26,Utilities,expense,316.84,Utilities transaction #548
+2024-04-07,Healthcare,expense,284.99,Healthcare transaction #549
+2024-06-18,Education,expense,875.95,Education transaction #550
+2025-12-09,Fitness,expense,89.29,Fitness transaction #551
+2025-02-10,Entertainment,expense,460.22,Entertainment transaction #552
+2025-04-17,Pet Care,expense,544.21,Pet Care transaction #553
+2024-04-02,Utilities,expense,130.96,Utilities transaction #554
+2025-11-25,Rent,expense,2710.63,Rent transaction #555
+2025-02-02,Groceries,expense,165.09,Groceries transaction #556
+2025-10-10,Refund,income,4564.95,Refund transaction #557
+2025-01-14,Dining,expense,136.34,Dining transaction #558
+2024-06-16,Entertainment,expense,571.65,Entertainment transaction #559
+2025-08-09,Travel,expense,366.1,Travel transaction #560
+2025-01-06,Home Maintenance,expense,376.49,Home Maintenance transaction #561
+2024-05-20,Education,expense,341.19,Education transaction #562
+2025-07-31,Groceries,expense,110.74,Groceries transaction #563
+2025-11-16,Education,expense,187.49,Education transaction #564
+2025-05-15,Fitness,expense,187.85,Fitness transaction #565
+2024-08-05,Education,expense,724.69,Education transaction #566
+2026-02-18,Travel,expense,1773.77,Travel transaction #567
+2025-03-03,Commission,income,2473.94,Commission transaction #568
+2024-07-30,Shopping,expense,399.37,Shopping transaction #569
+2025-05-09,Entertainment,expense,363.33,Entertainment transaction #570
+2026-03-14,Investment,income,6150.21,Investment transaction #571
+2024-12-02,Bonus,income,1307.23,Bonus transaction #572
+2024-09-28,Utilities,expense,317.45,Utilities transaction #573
+2025-01-12,Shopping,expense,77.46,Shopping transaction #574
+2025-04-10,Utilities,expense,290.35,Utilities transaction #575
+2025-07-23,Pet Care,expense,803.38,Pet Care transaction #576
+2024-04-06,Insurance,expense,253.26,Insurance transaction #577
+2024-04-09,Fitness,expense,212.45,Fitness transaction #578
+2026-03-16,Travel,expense,289.66,Travel transaction #579
+2025-07-06,Insurance,expense,625.57,Insurance transaction #580
+2025-07-19,Dining,expense,23.36,Dining transaction #581
+2026-02-17,Refund,income,2120.53,Refund transaction #582
+2025-06-23,Healthcare,expense,701.98,Healthcare transaction #583
+2025-09-10,Utilities,expense,114.02,Utilities transaction #584
+2025-07-22,Rent,expense,2150.61,Rent transaction #585
+2025-04-11,Insurance,expense,517.99,Insurance transaction #586
+2024-06-04,Subscriptions,expense,501.83,Subscriptions transaction #587
+2025-02-03,Education,expense,522.76,Education transaction #588
+2024-07-21,Fitness,expense,489.17,Fitness transaction #589
+2026-02-26,Utilities,expense,129.15,Utilities transaction #590
+2025-03-19,Pet Care,expense,15.85,Pet Care transaction #591
+2025-05-15,Transportation,expense,201.7,Transportation transaction #592
+2025-07-24,Education,expense,328.15,Education transaction #593
+2024-09-04,Healthcare,expense,106.24,Healthcare transaction #594
+2024-04-13,Education,expense,261.65,Education transaction #595
+2025-11-03,Business,income,2602.58,Business transaction #596
+2024-06-16,Transportation,expense,209.42,Transportation transaction #597
+2025-02-15,Shopping,expense,637.23,Shopping transaction #598
+2025-01-05,Healthcare,expense,500,Healthcare transaction #599
+2025-10-13,Subscriptions,expense,126.92,Subscriptions transaction #600
+2024-08-13,Dining,expense,40.33,Dining transaction #601
+2025-07-02,Pet Care,expense,444.21,Pet Care transaction #602
+2025-05-07,Education,expense,285.56,Education transaction #603
+2024-09-01,Healthcare,expense,60.65,Healthcare transaction #604
+2024-08-18,Salary,income,1659.76,Salary transaction #605
+2025-03-13,Rent,expense,1259.37,Rent transaction #606
+2025-02-07,Rent,expense,2108.72,Rent transaction #607
+2025-04-11,Subscriptions,expense,80.53,Subscriptions transaction #608
+2024-05-03,Subscriptions,expense,173.69,Subscriptions transaction #609
+2025-09-28,Bonus,income,2362.16,Bonus transaction #610
+2024-03-19,Insurance,expense,407.03,Insurance transaction #611
+2024-11-01,Transportation,expense,121.34,Transportation transaction #612
+2025-10-17,Transportation,expense,499.08,Transportation transaction #613
+2025-07-28,Rent,expense,1732.45,Rent transaction #614
+2024-04-07,Bonus,income,1848.51,Bonus transaction #615
+2025-03-12,Groceries,expense,59.01,Groceries transaction #616
+2024-10-15,Healthcare,expense,224.16,Healthcare transaction #617
+2025-01-19,Home Maintenance,expense,82.6,Home Maintenance transaction #618
+2024-10-15,Fitness,expense,438.76,Fitness transaction #619
+2024-04-05,Entertainment,expense,672.37,Entertainment transaction #620
+2025-01-13,Dining,expense,72.9,Dining transaction #621
+2025-01-19,Entertainment,expense,220.02,Entertainment transaction #622
+2024-07-07,Fitness,expense,775.31,Fitness transaction #623
+2024-12-16,Education,expense,381.58,Education transaction #624
+2025-08-13,Business,income,1825.11,Business transaction #625
+2024-05-01,Travel,expense,2038.63,Travel transaction #626
+2025-07-20,Business,income,631.92,Business transaction #627
+2024-07-16,Entertainment,expense,54.11,Entertainment transaction #628
+2024-07-29,Subscriptions,expense,640.62,Subscriptions transaction #629
+2024-12-26,Education,expense,390.79,Education transaction #630
+2026-01-26,Utilities,expense,192.94,Utilities transaction #631
+2025-07-11,Utilities,expense,165.9,Utilities transaction #632
+2024-07-16,Groceries,expense,238.41,Groceries transaction #633
+2024-11-10,Transportation,expense,538.93,Transportation transaction #634
+2025-04-11,Refund,income,5382.6,Refund transaction #635
+2024-07-08,Healthcare,expense,466.17,Healthcare transaction #636
+2025-05-28,Business,income,1370.67,Business transaction #637
+2024-06-05,Home Maintenance,expense,208.26,Home Maintenance transaction #638
+2024-10-22,Freelance,income,6550.67,Freelance transaction #639
+2025-07-22,Side Hustle,income,5395.3,Side Hustle transaction #640
+2024-11-18,Healthcare,expense,103.35,Healthcare transaction #641
+2025-02-08,Subscriptions,expense,729.9,Subscriptions transaction #642
+2024-06-26,Commission,income,6499.81,Commission transaction #643
+2024-11-12,Pet Care,expense,483.97,Pet Care transaction #644
+2026-02-25,Entertainment,expense,94.6,Entertainment transaction #645
+2024-06-25,Rental Income,income,4437.53,Rental Income transaction #646
+2025-05-24,Groceries,expense,68.34,Groceries transaction #647
+2025-08-04,Education,expense,427.83,Education transaction #648
+2025-06-08,Transportation,expense,41.61,Transportation transaction #649
+2025-06-25,Salary,income,910.12,Salary transaction #650
+2024-06-02,Entertainment,expense,520.45,Entertainment transaction #651
+2025-02-05,Bonus,income,5976.52,Bonus transaction #652
+2024-04-01,Utilities,expense,75.34,Utilities transaction #653
+2025-01-19,Education,expense,662.87,Education transaction #654
+2024-10-11,Entertainment,expense,324.19,Entertainment transaction #655
+2025-06-16,Investment,income,2091.26,Investment transaction #656
+2025-02-17,Refund,income,4654.6,Refund transaction #657
+2026-01-26,Utilities,expense,237.95,Utilities transaction #658
+2026-02-01,Education,expense,355.17,Education transaction #659
+2025-02-09,Entertainment,expense,732.69,Entertainment transaction #660
+2026-02-01,Transportation,expense,412.21,Transportation transaction #661
+2024-06-15,Groceries,expense,183.78,Groceries transaction #662
+2025-02-21,Healthcare,expense,211.97,Healthcare transaction #663
+2024-07-11,Transportation,expense,441.92,Transportation transaction #664
+2025-04-17,Utilities,expense,331.68,Utilities transaction #665
+2024-06-07,Home Maintenance,expense,407.31,Home Maintenance transaction #666
+2025-01-13,Utilities,expense,164.42,Utilities transaction #667
+2024-12-11,Rent,expense,2421.64,Rent transaction #668
+2024-07-26,Rental Income,income,5448.86,Rental Income transaction #669
+2025-07-01,Insurance,expense,365.82,Insurance transaction #670
+2025-05-28,Travel,expense,444.34,Travel transaction #671
+2025-10-19,Dining,expense,686.88,Dining transaction #672
+2024-06-08,Healthcare,expense,457.4,Healthcare transaction #673
+2024-07-25,Travel,expense,224.56,Travel transaction #674
+2024-05-21,Healthcare,expense,335.87,Healthcare transaction #675
+2026-02-24,Groceries,expense,96.53,Groceries transaction #676
+2024-04-12,Shopping,expense,647.69,Shopping transaction #677
+2025-03-08,Freelance,income,6599.41,Freelance transaction #678
+2024-11-25,Fitness,expense,590.37,Fitness transaction #679
+2025-10-10,Insurance,expense,320.07,Insurance transaction #680
+2025-08-27,Education,expense,692.82,Education transaction #681
+2026-01-18,Dining,expense,78.1,Dining transaction #682
+2025-07-12,Education,expense,30.23,Education transaction #683
+2025-12-08,Travel,expense,829.98,Travel transaction #684
+2025-06-13,Dining,expense,47.75,Dining transaction #685
+2025-03-25,Entertainment,expense,90.37,Entertainment transaction #686
+2025-06-13,Education,expense,647.7,Education transaction #687
+2025-01-07,Business,income,710.92,Business transaction #688
+2025-11-10,Insurance,expense,215.24,Insurance transaction #689
+2025-11-07,Freelance,income,6230.8,Freelance transaction #690
+2024-04-29,Education,expense,850.2,Education transaction #691
+2024-06-11,Gift,income,6267.79,Gift transaction #692
+2024-04-26,Side Hustle,income,1741.08,Side Hustle transaction #693
+2026-01-31,Pet Care,expense,138.1,Pet Care transaction #694
+2024-08-16,Dining,expense,640.54,Dining transaction #695
+2025-03-07,Entertainment,expense,214.67,Entertainment transaction #696
+2025-10-08,Transportation,expense,410.06,Transportation transaction #697
+2024-06-26,Refund,income,5537,Refund transaction #698
+2025-10-04,Travel,expense,287.36,Travel transaction #699
+2024-07-06,Utilities,expense,337.18,Utilities transaction #700
+2025-05-27,Shopping,expense,238.14,Shopping transaction #701
+2025-08-18,Fitness,expense,687.41,Fitness transaction #702
+2025-02-19,Fitness,expense,496.93,Fitness transaction #703
+2025-09-04,Home Maintenance,expense,228.55,Home Maintenance transaction #704
+2024-09-04,Groceries,expense,151.77,Groceries transaction #705
+2025-11-24,Insurance,expense,802.93,Insurance transaction #706
+2025-12-13,Healthcare,expense,712.3,Healthcare transaction #707
+2025-07-11,Pet Care,expense,202.17,Pet Care transaction #708
+2024-04-30,Insurance,expense,219.63,Insurance transaction #709
+2024-05-31,Groceries,expense,238.26,Groceries transaction #710
+2024-09-13,Shopping,expense,592.29,Shopping transaction #711
+2024-10-09,Freelance,income,6171.62,Freelance transaction #712
+2025-06-30,Education,expense,99.97,Education transaction #713
+2024-08-20,Pet Care,expense,262.33,Pet Care transaction #714
+2025-09-27,Education,expense,479.62,Education transaction #715
+2024-04-14,Healthcare,expense,744.72,Healthcare transaction #716
+2024-07-06,Freelance,income,781.16,Freelance transaction #717
+2024-08-23,Investment,income,1594.69,Investment transaction #718
+2025-08-16,Insurance,expense,332.22,Insurance transaction #719
+2025-04-29,Groceries,expense,75.7,Groceries transaction #720
+2025-10-08,Rent,expense,2203.83,Rent transaction #721
+2025-02-12,Groceries,expense,109.38,Groceries transaction #722
+2024-10-15,Bonus,income,4338.47,Bonus transaction #723
+2024-04-05,Healthcare,expense,764.98,Healthcare transaction #724
+2025-07-06,Utilities,expense,99.07,Utilities transaction #725
+2024-06-23,Business,income,2463.87,Business transaction #726
+2024-09-17,Transportation,expense,422.1,Transportation transaction #727
+2025-08-15,Gift,income,5220.26,Gift transaction #728
+2026-03-14,Rent,expense,2765.07,Rent transaction #729
+2025-06-06,Subscriptions,expense,773.54,Subscriptions transaction #730
+2025-02-19,Rent,expense,1522.57,Rent transaction #731
+2024-04-26,Travel,expense,707.26,Travel transaction #732
+2024-06-15,Home Maintenance,expense,850.31,Home Maintenance transaction #733
+2024-04-10,Rental Income,income,3892.25,Rental Income transaction #734
+2024-07-17,Utilities,expense,148.31,Utilities transaction #735
+2025-08-01,Gift,income,5507.86,Gift transaction #736
+2026-01-01,Home Maintenance,expense,451.14,Home Maintenance transaction #737
+2024-04-24,Subscriptions,expense,483.41,Subscriptions transaction #738
+2024-10-13,Rental Income,income,3719.01,Rental Income transaction #739
+2024-04-17,Investment,income,6381.94,Investment transaction #740
+2025-11-02,Pet Care,expense,423.18,Pet Care transaction #741
+2025-12-05,Subscriptions,expense,176.83,Subscriptions transaction #742
+2025-02-15,Groceries,expense,220.35,Groceries transaction #743
+2024-05-30,Entertainment,expense,170.35,Entertainment transaction #744
+2025-02-13,Utilities,expense,327.36,Utilities transaction #745
+2024-04-30,Fitness,expense,775.88,Fitness transaction #746
+2025-10-04,Subscriptions,expense,894.3,Subscriptions transaction #747
+2024-11-27,Travel,expense,1492.27,Travel transaction #748
+2025-11-21,Rental Income,income,1903.28,Rental Income transaction #749
+2026-03-15,Fitness,expense,661.43,Fitness transaction #750
+2025-08-26,Commission,income,643.78,Commission transaction #751
+2025-09-11,Entertainment,expense,134.73,Entertainment transaction #752
+2024-10-12,Education,expense,672.72,Education transaction #753
+2024-09-18,Education,expense,43.01,Education transaction #754
+2024-11-30,Groceries,expense,30.66,Groceries transaction #755
+2025-11-01,Transportation,expense,536.88,Transportation transaction #756
+2026-03-10,Shopping,expense,253.99,Shopping transaction #757
+2024-06-24,Insurance,expense,871.28,Insurance transaction #758
+2024-04-29,Investment,income,2892.13,Investment transaction #759
+2026-02-26,Insurance,expense,540.23,Insurance transaction #760
+2025-04-11,Shopping,expense,161.73,Shopping transaction #761
+2025-01-12,Home Maintenance,expense,53.79,Home Maintenance transaction #762
+2025-11-14,Entertainment,expense,117.01,Entertainment transaction #763
+2024-09-20,Education,expense,671.5,Education transaction #764
+2025-06-13,Entertainment,expense,546.86,Entertainment transaction #765
+2026-03-05,Entertainment,expense,173.55,Entertainment transaction #766
+2025-03-07,Freelance,income,6206.45,Freelance transaction #767
+2025-09-15,Travel,expense,1985.9,Travel transaction #768
+2025-01-15,Subscriptions,expense,129.87,Subscriptions transaction #769
+2024-06-07,Education,expense,452.24,Education transaction #770
+2026-01-03,Dining,expense,232.01,Dining transaction #771
+2025-10-21,Gift,income,4792.76,Gift transaction #772
+2024-10-24,Utilities,expense,97.27,Utilities transaction #773
+2025-11-03,Education,expense,166.95,Education transaction #774
+2024-12-02,Rental Income,income,3284.55,Rental Income transaction #775
+2025-05-14,Groceries,expense,165.59,Groceries transaction #776
+2024-07-21,Healthcare,expense,418.94,Healthcare transaction #777
+2025-05-12,Freelance,income,5346.55,Freelance transaction #778
+2025-03-16,Insurance,expense,821.31,Insurance transaction #779
+2024-09-20,Shopping,expense,875.38,Shopping transaction #780
+2025-11-06,Pet Care,expense,482.17,Pet Care transaction #781
+2024-11-21,Utilities,expense,131.91,Utilities transaction #782
+2025-08-18,Rental Income,income,3266.87,Rental Income transaction #783
+2025-02-04,Pet Care,expense,183.62,Pet Care transaction #784
+2024-11-21,Bonus,income,3312.66,Bonus transaction #785
+2025-11-03,Rent,expense,1369.43,Rent transaction #786
+2024-12-31,Dining,expense,255.01,Dining transaction #787
+2024-09-06,Utilities,expense,80.16,Utilities transaction #788
+2025-05-22,Subscriptions,expense,63.53,Subscriptions transaction #789
+2024-04-29,Travel,expense,438.19,Travel transaction #790
+2024-04-08,Education,expense,224.87,Education transaction #791
+2025-07-14,Subscriptions,expense,707.84,Subscriptions transaction #792
+2026-01-21,Entertainment,expense,650.3,Entertainment transaction #793
+2025-04-16,Rent,expense,1805.31,Rent transaction #794
+2025-12-15,Subscriptions,expense,496.64,Subscriptions transaction #795
+2025-09-07,Groceries,expense,93.78,Groceries transaction #796
+2025-06-29,Fitness,expense,771.76,Fitness transaction #797
+2024-12-08,Travel,expense,906.45,Travel transaction #798
+2025-05-17,Salary,income,4393.43,Salary transaction #799
+2024-11-17,Healthcare,expense,585.11,Healthcare transaction #800
+2024-12-02,Home Maintenance,expense,534.95,Home Maintenance transaction #801
+2024-07-17,Pet Care,expense,376.97,Pet Care transaction #802
+2024-12-08,Travel,expense,1801.25,Travel transaction #803
+2026-02-19,Refund,income,2689.32,Refund transaction #804
+2024-07-07,Insurance,expense,374.62,Insurance transaction #805
+2026-01-03,Insurance,expense,877.82,Insurance transaction #806
+2025-09-15,Subscriptions,expense,413.41,Subscriptions transaction #807
+2026-02-06,Groceries,expense,141.58,Groceries transaction #808
+2024-07-29,Home Maintenance,expense,328.87,Home Maintenance transaction #809
+2024-12-23,Transportation,expense,307.24,Transportation transaction #810
+2025-03-12,Insurance,expense,261.97,Insurance transaction #811
+2025-09-29,Rental Income,income,1923.19,Rental Income transaction #812
+2025-01-27,Dining,expense,837.13,Dining transaction #813
+2024-03-17,Education,expense,733.66,Education transaction #814
+2024-08-30,Transportation,expense,121.09,Transportation transaction #815
+2026-01-16,Entertainment,expense,412.77,Entertainment transaction #816
+2026-03-14,Dining,expense,37.99,Dining transaction #817
+2024-05-30,Utilities,expense,77.64,Utilities transaction #818
+2025-12-02,Shopping,expense,96.34,Shopping transaction #819
+2024-11-18,Entertainment,expense,775.26,Entertainment transaction #820
+2026-01-02,Shopping,expense,266.11,Shopping transaction #821
+2024-05-21,Investment,income,6760.92,Investment transaction #822
+2024-10-15,Dining,expense,540.77,Dining transaction #823
+2025-11-05,Commission,income,665.21,Commission transaction #824
+2025-09-06,Subscriptions,expense,45.36,Subscriptions transaction #825
+2025-05-19,Utilities,expense,201.54,Utilities transaction #826
+2025-05-14,Dining,expense,471.03,Dining transaction #827
+2024-12-14,Groceries,expense,114.62,Groceries transaction #828
+2025-08-30,Pet Care,expense,816.1,Pet Care transaction #829
+2025-04-04,Transportation,expense,661.39,Transportation transaction #830
+2025-09-12,Entertainment,expense,729.34,Entertainment transaction #831
+2024-06-22,Rent,expense,1214.36,Rent transaction #832
+2025-03-30,Entertainment,expense,204.14,Entertainment transaction #833
+2024-09-12,Entertainment,expense,760.41,Entertainment transaction #834
+2024-10-13,Home Maintenance,expense,24.61,Home Maintenance transaction #835
+2024-09-28,Bonus,income,6739.67,Bonus transaction #836
+2025-07-16,Fitness,expense,552.36,Fitness transaction #837
+2025-06-01,Groceries,expense,39.08,Groceries transaction #838
+2024-09-07,Groceries,expense,37.57,Groceries transaction #839
+2024-06-22,Travel,expense,1196.11,Travel transaction #840
+2025-11-19,Insurance,expense,831,Insurance transaction #841
+2025-12-05,Freelance,income,2399.51,Freelance transaction #842
+2024-06-15,Home Maintenance,expense,620.01,Home Maintenance transaction #843
+2025-07-28,Business,income,5292.6,Business transaction #844
+2024-09-20,Pet Care,expense,556.32,Pet Care transaction #845
+2025-04-05,Home Maintenance,expense,620.23,Home Maintenance transaction #846
+2025-07-08,Dining,expense,255.72,Dining transaction #847
+2025-05-02,Shopping,expense,793.24,Shopping transaction #848
+2025-08-31,Rent,expense,1283.04,Rent transaction #849
+2024-06-16,Shopping,expense,803,Shopping transaction #850
+2024-04-10,Healthcare,expense,202.13,Healthcare transaction #851
+2024-09-30,Commission,income,2705.96,Commission transaction #852
+2024-10-13,Home Maintenance,expense,845.63,Home Maintenance transaction #853
+2025-11-05,Travel,expense,1527.81,Travel transaction #854
+2024-09-19,Bonus,income,1612.87,Bonus transaction #855
+2025-03-30,Entertainment,expense,24.9,Entertainment transaction #856
+2025-03-20,Bonus,income,3924.47,Bonus transaction #857
+2025-07-22,Shopping,expense,517.76,Shopping transaction #858
+2026-03-07,Home Maintenance,expense,210.97,Home Maintenance transaction #859
+2025-08-07,Insurance,expense,760.21,Insurance transaction #860
+2025-11-08,Subscriptions,expense,302.51,Subscriptions transaction #861
+2024-08-16,Dining,expense,404.15,Dining transaction #862
+2025-01-16,Utilities,expense,193.72,Utilities transaction #863
+2025-11-18,Travel,expense,1787.25,Travel transaction #864
+2024-04-19,Fitness,expense,612.81,Fitness transaction #865
+2025-10-03,Home Maintenance,expense,514.53,Home Maintenance transaction #866
+2025-06-17,Dining,expense,148.56,Dining transaction #867
+2026-01-01,Entertainment,expense,325.02,Entertainment transaction #868
+2025-04-27,Bonus,income,2775.2,Bonus transaction #869
+2026-01-26,Education,expense,381.4,Education transaction #870
+2024-07-19,Refund,income,6691.44,Refund transaction #871
+2024-08-04,Entertainment,expense,461.98,Entertainment transaction #872
+2024-07-17,Home Maintenance,expense,318.25,Home Maintenance transaction #873
+2024-05-31,Shopping,expense,330.01,Shopping transaction #874
+2025-03-18,Rental Income,income,6516.4,Rental Income transaction #875
+2024-03-18,Groceries,expense,185.35,Groceries transaction #876
+2025-12-23,Entertainment,expense,502.42,Entertainment transaction #877
+2024-05-21,Home Maintenance,expense,560.03,Home Maintenance transaction #878
+2025-10-11,Freelance,income,2260.26,Freelance transaction #879
+2024-11-21,Utilities,expense,183.84,Utilities transaction #880
+2024-04-27,Education,expense,473.16,Education transaction #881
+2026-02-01,Shopping,expense,876.59,Shopping transaction #882
+2025-10-31,Rent,expense,1902.86,Rent transaction #883
+2024-05-10,Rent,expense,2244.37,Rent transaction #884
+2024-08-27,Insurance,expense,741.85,Insurance transaction #885
+2024-07-22,Shopping,expense,887.59,Shopping transaction #886
+2025-08-22,Home Maintenance,expense,358.73,Home Maintenance transaction #887
+2024-11-29,Side Hustle,income,3205.08,Side Hustle transaction #888
+2025-07-25,Pet Care,expense,201.44,Pet Care transaction #889
+2024-09-11,Transportation,expense,533.8,Transportation transaction #890
+2024-05-20,Transportation,expense,241.93,Transportation transaction #891
+2024-09-20,Healthcare,expense,66.43,Healthcare transaction #892
+2025-04-15,Insurance,expense,467.76,Insurance transaction #893
+2024-05-19,Dining,expense,553.01,Dining transaction #894
+2024-09-02,Pet Care,expense,111.32,Pet Care transaction #895
+2025-10-20,Pet Care,expense,704.6,Pet Care transaction #896
+2025-01-23,Commission,income,5173.38,Commission transaction #897
+2026-02-16,Home Maintenance,expense,430.73,Home Maintenance transaction #898
+2024-12-20,Shopping,expense,797.34,Shopping transaction #899
+2025-08-26,Fitness,expense,824.89,Fitness transaction #900
+2024-07-13,Travel,expense,1638.84,Travel transaction #901
+2025-11-29,Bonus,income,6172.33,Bonus transaction #902
+2025-10-29,Utilities,expense,210.61,Utilities transaction #903
+2025-03-26,Transportation,expense,622.83,Transportation transaction #904
+2025-03-26,Home Maintenance,expense,584.3,Home Maintenance transaction #905
+2024-09-23,Shopping,expense,169.39,Shopping transaction #906
+2024-08-20,Home Maintenance,expense,470.23,Home Maintenance transaction #907
+2025-11-12,Salary,income,281.42,Salary transaction #908
+2024-12-31,Pet Care,expense,301.44,Pet Care transaction #909
+2025-06-11,Fitness,expense,522.77,Fitness transaction #910
+2024-12-01,Education,expense,527.76,Education transaction #911
+2025-06-11,Commission,income,4286.68,Commission transaction #912
+2024-11-18,Insurance,expense,110.25,Insurance transaction #913
+2026-02-02,Salary,income,5071.77,Salary transaction #914
+2025-03-22,Transportation,expense,756.15,Transportation transaction #915
+2025-12-16,Entertainment,expense,130.2,Entertainment transaction #916
+2024-11-03,Dining,expense,248.32,Dining transaction #917
+2025-11-28,Groceries,expense,176.91,Groceries transaction #918
+2025-03-29,Dining,expense,656.31,Dining transaction #919
+2025-07-05,Commission,income,1530.06,Commission transaction #920
+2024-11-14,Entertainment,expense,613.07,Entertainment transaction #921
+2025-06-24,Freelance,income,4365.59,Freelance transaction #922
+2025-09-10,Side Hustle,income,792.18,Side Hustle transaction #923
+2026-01-02,Groceries,expense,142.61,Groceries transaction #924
+2024-05-17,Utilities,expense,337.79,Utilities transaction #925
+2025-06-19,Education,expense,391.33,Education transaction #926
+2024-08-27,Pet Care,expense,475.84,Pet Care transaction #927
+2024-12-19,Travel,expense,467.16,Travel transaction #928
+2024-03-18,Transportation,expense,372.44,Transportation transaction #929
+2025-02-14,Rental Income,income,4834,Rental Income transaction #930
+2024-09-14,Utilities,expense,136.45,Utilities transaction #931
+2025-04-20,Subscriptions,expense,705.22,Subscriptions transaction #932
+2024-11-05,Insurance,expense,807.71,Insurance transaction #933
+2024-12-17,Rent,expense,1672.14,Rent transaction #934
+2024-10-27,Entertainment,expense,464.98,Entertainment transaction #935
+2025-01-13,Travel,expense,1931.73,Travel transaction #936
+2025-12-07,Entertainment,expense,272.05,Entertainment transaction #937
+2024-08-25,Shopping,expense,522.55,Shopping transaction #938
+2024-05-30,Groceries,expense,70,Groceries transaction #939
+2025-04-15,Insurance,expense,869.88,Insurance transaction #940
+2025-11-27,Utilities,expense,191.57,Utilities transaction #941
+2025-03-31,Insurance,expense,147.45,Insurance transaction #942
+2024-07-12,Dining,expense,401.69,Dining transaction #943
+2024-06-03,Travel,expense,201.25,Travel transaction #944
+2025-12-06,Subscriptions,expense,440.29,Subscriptions transaction #945
+2025-10-28,Transportation,expense,582.29,Transportation transaction #946
+2025-07-29,Healthcare,expense,843.7,Healthcare transaction #947
+2025-09-29,Pet Care,expense,184.45,Pet Care transaction #948
+2025-03-16,Dining,expense,780.51,Dining transaction #949
+2025-12-30,Pet Care,expense,317.9,Pet Care transaction #950
+2025-04-04,Pet Care,expense,604.81,Pet Care transaction #951
+2025-11-24,Education,expense,557.8,Education transaction #952
+2025-09-09,Groceries,expense,112.24,Groceries transaction #953
+2024-11-24,Dining,expense,822.64,Dining transaction #954
+2024-09-03,Pet Care,expense,57.87,Pet Care transaction #955
+2025-08-21,Transportation,expense,243.39,Transportation transaction #956
+2024-04-05,Education,expense,191.31,Education transaction #957
+2024-10-03,Shopping,expense,385.29,Shopping transaction #958
+2024-04-21,Healthcare,expense,749.47,Healthcare transaction #959
+2024-07-22,Rent,expense,1447.58,Rent transaction #960
+2026-01-30,Fitness,expense,463.27,Fitness transaction #961
+2025-09-30,Insurance,expense,410.19,Insurance transaction #962
+2025-07-31,Utilities,expense,251.6,Utilities transaction #963
+2024-05-25,Shopping,expense,498.77,Shopping transaction #964
+2025-03-27,Fitness,expense,676.33,Fitness transaction #965
+2025-07-19,Home Maintenance,expense,258.47,Home Maintenance transaction #966
+2025-12-14,Bonus,income,6021.5,Bonus transaction #967
+2026-02-15,Groceries,expense,232.91,Groceries transaction #968
+2025-04-15,Education,expense,620.75,Education transaction #969
+2025-01-19,Healthcare,expense,387.15,Healthcare transaction #970
+2024-10-28,Education,expense,79.01,Education transaction #971
+2025-08-25,Gift,income,3525.93,Gift transaction #972
+2025-11-15,Insurance,expense,73.91,Insurance transaction #973
+2025-09-21,Shopping,expense,661.64,Shopping transaction #974
+2025-05-13,Refund,income,4155.84,Refund transaction #975
+2026-01-09,Pet Care,expense,760.35,Pet Care transaction #976
+2025-08-21,Education,expense,218.97,Education transaction #977
+2024-06-28,Home Maintenance,expense,643.89,Home Maintenance transaction #978
+2025-04-30,Pet Care,expense,654.54,Pet Care transaction #979
+2025-09-07,Pet Care,expense,125.56,Pet Care transaction #980
+2025-01-16,Home Maintenance,expense,593.8,Home Maintenance transaction #981
+2024-06-01,Transportation,expense,551.63,Transportation transaction #982
+2024-04-13,Home Maintenance,expense,181.71,Home Maintenance transaction #983
+2024-10-24,Utilities,expense,264.83,Utilities transaction #984
+2024-06-29,Transportation,expense,701.14,Transportation transaction #985
+2024-10-22,Side Hustle,income,5033.13,Side Hustle transaction #986
+2024-12-15,Home Maintenance,expense,736.93,Home Maintenance transaction #987
+2024-12-16,Healthcare,expense,741.1,Healthcare transaction #988
+2025-08-20,Travel,expense,1996.76,Travel transaction #989
+2026-02-25,Subscriptions,expense,656.14,Subscriptions transaction #990
+2024-11-22,Pet Care,expense,361.4,Pet Care transaction #991
+2025-04-12,Travel,expense,2161.33,Travel transaction #992
+2025-10-19,Transportation,expense,189.4,Transportation transaction #993
+2024-11-26,Salary,income,3173.81,Salary transaction #994
+2024-06-10,Insurance,expense,140.88,Insurance transaction #995
+2025-10-20,Dining,expense,656.7,Dining transaction #996
+2024-05-13,Utilities,expense,103.13,Utilities transaction #997
+2024-04-14,Subscriptions,expense,793.26,Subscriptions transaction #998
+2025-05-16,Dining,expense,589.95,Dining transaction #999
+2024-07-27,Subscriptions,expense,632.07,Subscriptions transaction #1000
